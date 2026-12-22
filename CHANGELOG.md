@@ -2,6 +2,14 @@
 
 本文件用于记录 PodNote 项目的所有版本迭代、功能修改、问题修复和架构调整。所有 Agent 和开发者在完成代码修改后，均需在此记录变更。
 
+## [1.4.4] - 2026-12-22
+- **执行人**: Agent (Antigravity)
+- **类型**: [修复]
+- **受影响模块**: 前端 UI / CSS 样式
+- **变更明细**:
+  - **修复飞牛 App 顶部重复留白**：移除 `./build/app/www/css/header.css` 中 `.editor-header` 的 `env(safe-area-inset-top, 0px)` 高度叠加与 `padding-top`，保留底部与左右安全区适配。
+  - **刷新应用版本**：将 `./build/manifest` 版本递增至 1.4.4。
+
 ## [1.4.3] - 2026-11-06
 - **执行人**: Agent (Copilot)
 - **类型**: [修改] / [修复]
